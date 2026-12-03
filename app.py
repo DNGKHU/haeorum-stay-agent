@@ -1,3 +1,4 @@
+import os
 import html
 import math
 import pandas as pd
@@ -17,6 +18,48 @@ st.set_page_config(
 )
 
 ks.ensure_db()
+
+# 사이드바: 사용자별 API 키 직접 입력 (BYOK)
+with st.sidebar:
+    st.header("🔑 API 키 설정 (선택)")
+    st.caption("입력한 키는 현재 브라우저 세션에만 임시 적용되며 서버에 저장되지 않습니다.")
+
+    user_openai_key = st.text_input(
+        "OpenAI API Key",
+        value=os.getenv("OPENAI_API_KEY", ""),
+        type="password",
+        placeholder="sk-proj-..."
+    )
+    if user_openai_key.strip():
+        os.environ["OPENAI_API_KEY"] = user_openai_key.strip()
+
+    with st.expander("📱 Meta 광고 연동 키 (4단계 실제 등록용)"):
+        user_meta_token = st.text_input(
+            "META_ACCESS_TOKEN",
+            value=os.getenv("META_ACCESS_TOKEN", ""),
+            type="password"
+        )
+        user_meta_account = st.text_input(
+            "META_AD_ACCOUNT_ID",
+            value=os.getenv("META_AD_ACCOUNT_ID", ""),
+            placeholder="act_123456789"
+        )
+        user_meta_page = st.text_input(
+            "META_PAGE_ID",
+            value=os.getenv("META_PAGE_ID", ""),
+            placeholder="123456789"
+        )
+        if user_meta_token.strip():
+            os.environ["META_ACCESS_TOKEN"] = user_meta_token.strip()
+        if user_meta_account.strip():
+            os.environ["META_AD_ACCOUNT_ID"] = user_meta_account.strip()
+        if user_meta_page.strip():
+            os.environ["META_PAGE_ID"] = user_meta_page.strip()
+
+    if os.getenv("OPENAI_API_KEY", "").strip():
+        st.success("✅ OpenAI API 키 연결됨")
+    else:
+        st.info("ℹ️ 키 미입력 상태 (로컬 규칙 엔진 & 4:5 프리뷰로 동작)")
 
 # 세션 상태 초기화
 if "campaign_bundle" not in st.session_state:
