@@ -1,0 +1,429 @@
+{
+  "DOC-020": {
+    "raw_text": "루프탑 별이 아름다웠어요!",
+    "triples": [
+      {
+        "subject": "고객",
+        "relation": "선호함",
+        "object": "루프탑 별보기",
+        "node_type": "strength",
+        "source": "DOC-020"
+      }
+    ],
+    "extractor": "LLM 동적 추출 (정상 연결 (gpt-4o-mini))"
+  },
+  "DOC-019": {
+    "raw_text": "정말 아름답습니다!!!",
+    "triples": [
+      {
+        "subject": "고객",
+        "relation": "칭찬함",
+        "object": "숙소의 아름다움",
+        "node_type": "strength",
+        "source": "DOC-019"
+      }
+    ],
+    "extractor": "LLM 동적 추출 (정상 연결 (gpt-4o-mini))"
+  },
+  "DOC-018": {
+    "raw_text": "낭만적인 밤, 맛있는 식사!",
+    "triples": [
+      {
+        "subject": "고객",
+        "relation": "선호함",
+        "object": "낭만적인 밤",
+        "node_type": "strength",
+        "source": "DOC-018"
+      },
+      {
+        "subject": "고객",
+        "relation": "선호함",
+        "object": "맛있는 식사",
+        "node_type": "strength",
+        "source": "DOC-018"
+      }
+    ],
+    "extractor": "LLM 동적 추출 (정상 연결 (gpt-4o-mini))"
+  },
+  "DOC-017": {
+    "raw_text": "별이 참 많이 보이는 낭만적인 루프탑!",
+    "triples": [
+      {
+        "subject": "고객",
+        "relation": "선호함",
+        "object": "루프탑 별보기",
+        "node_type": "strength",
+        "source": "DOC-017"
+      }
+    ],
+    "extractor": "LLM 동적 추출 (정상 연결 (gpt-4o-mini))"
+  },
+  "DOC-016": {
+    "raw_text": "밤에 루프탑이 정말 좋았어요!",
+    "triples": [
+      {
+        "subject": "고객",
+        "relation": "좋아함",
+        "object": "밤에 루프탑",
+        "node_type": "strength",
+        "source": "DOC-016"
+      }
+    ],
+    "extractor": "LLM 동적 추출 (정상 연결 (gpt-4o-mini))"
+  },
+  "DOC-015": {
+    "raw_text": "루프탑에서 별이 쏟아졌어요!",
+    "triples": [
+      {
+        "subject": "고객",
+        "relation": "경험함",
+        "object": "루프탑에서 별이 쏟아짐",
+        "node_type": "strength",
+        "source": "DOC-015"
+      }
+    ],
+    "extractor": "LLM 동적 추출 (정상 연결 (gpt-4o-mini))"
+  },
+  "DOC-014": {
+    "raw_text": "[1차 캠페인 학습 결과] 시안 B(오션뷰·조식형)가 CTR 0.0% (시안 A 0.0% 대비 약 1.8배), 예약 0건, 예약당 비용 0원으로 압도적 우위를 기록함.",
+    "triples": [
+      {
+        "subject": "시안 B(오션뷰·조식형)",
+        "relation": "CTR",
+        "object": "0.0%",
+        "node_type": "strength",
+        "source": "DOC-014"
+      },
+      {
+        "subject": "시안 B(오션뷰·조식형)",
+        "relation": "예약",
+        "object": "0건",
+        "node_type": "strength",
+        "source": "DOC-014"
+      },
+      {
+        "subject": "시안 B(오션뷰·조식형)",
+        "relation": "예약당 비용",
+        "object": "0원",
+        "node_type": "strength",
+        "source": "DOC-014"
+      },
+      {
+        "subject": "시안 B(오션뷰·조식형)",
+        "relation": "우위 기록함",
+        "object": "시안 A(0.0% 대비 약 1.8배)",
+        "node_type": "strength",
+        "source": "DOC-014"
+      }
+    ],
+    "extractor": "LLM 동적 추출 (정상 연결 (gpt-4o-mini))"
+  },
+  "DOC-013": {
+    "raw_text": "[1차 캠페인 학습 결과] 시안 B(오션뷰·조식형)가 CTR 0.0% (시안 A 0.0% 대비 약 1.8배), 예약 0건, 예약당 비용 0원으로 압도적 우위를 기록함.",
+    "triples": [
+      {
+        "subject": "시안 B(오션뷰·조식형)",
+        "relation": "CTR",
+        "object": "0.0%",
+        "node_type": "strength",
+        "source": "DOC-013"
+      },
+      {
+        "subject": "시안 B(오션뷰·조식형)",
+        "relation": "예약",
+        "object": "0건",
+        "node_type": "strength",
+        "source": "DOC-013"
+      },
+      {
+        "subject": "시안 B(오션뷰·조식형)",
+        "relation": "예약당 비용",
+        "object": "0원",
+        "node_type": "strength",
+        "source": "DOC-013"
+      }
+    ],
+    "extractor": "LLM 동적 추출 (정상 연결 (gpt-4o-mini))"
+  },
+  "DOC-012": {
+    "raw_text": "[1차 캠페인 학습 결과] 시안 B(오션뷰·조식형)가 CTR 0.0% (시안 A 0.0% 대비 약 1.8배), 예약 0건, 예약당 비용 0원으로 압도적 우위를 기록함.",
+    "triples": [
+      {
+        "subject": "시안 B(오션뷰·조식형)",
+        "relation": "CTR",
+        "object": "0.0%",
+        "node_type": "strength",
+        "source": "DOC-012"
+      },
+      {
+        "subject": "시안 B(오션뷰·조식형)",
+        "relation": "예약",
+        "object": "0건",
+        "node_type": "strength",
+        "source": "DOC-012"
+      },
+      {
+        "subject": "시안 B(오션뷰·조식형)",
+        "relation": "예약당 비용",
+        "object": "0원",
+        "node_type": "strength",
+        "source": "DOC-012"
+      },
+      {
+        "subject": "시안 B(오션뷰·조식형)",
+        "relation": "우위",
+        "object": "시안 A(0.0% 대비 약 1.8배)",
+        "node_type": "strength",
+        "source": "DOC-012"
+      }
+    ],
+    "extractor": "LLM 동적 추출 (정상 연결 (gpt-4o-mini))"
+  },
+  "DOC-011": {
+    "raw_text": "[1차 캠페인 학습 결과] 시안 B(오션뷰·조식형)가 CTR 1.79% (시안 A 0.99% 대비 약 1.8배), 예약 11건, 예약당 비용 22,727원으로 압도적 우위를 기록함.",
+    "triples": [
+      {
+        "subject": "시안 B(오션뷰·조식형)",
+        "relation": "CTR",
+        "object": "1.79%",
+        "node_type": "strength",
+        "source": "DOC-011"
+      },
+      {
+        "subject": "시안 A",
+        "relation": "CTR",
+        "object": "0.99%",
+        "node_type": "strength",
+        "source": "DOC-011"
+      },
+      {
+        "subject": "시안 B(오션뷰·조식형)",
+        "relation": "예약 건수",
+        "object": "11건",
+        "node_type": "strength",
+        "source": "DOC-011"
+      },
+      {
+        "subject": "시안 B(오션뷰·조식형)",
+        "relation": "예약당 비용",
+        "object": "22,727원",
+        "node_type": "strength",
+        "source": "DOC-011"
+      }
+    ],
+    "extractor": "LLM 동적 추출 (정상 연결 (gpt-4o-mini))"
+  },
+  "DOC-010": {
+    "raw_text": "연인들을 위한 숙소로 최고인 것 같습니다. 넘 좋아요.",
+    "triples": [
+      {
+        "subject": "연인",
+        "relation": "선호함",
+        "object": "숙소",
+        "node_type": "strength",
+        "source": "DOC-010"
+      }
+    ],
+    "extractor": "LLM 동적 추출 (정상 연결 (gpt-4o-mini))"
+  },
+  "DOC-009": {
+    "raw_text": "아이들이 참 좋아해요. 침대도 푹신하고 좋아요.",
+    "triples": [
+      {
+        "subject": "아이들",
+        "relation": "좋아함",
+        "object": "침대",
+        "node_type": "strength",
+        "source": "DOC-009"
+      },
+      {
+        "subject": "아이들",
+        "relation": "좋아함",
+        "object": "숙소",
+        "node_type": "strength",
+        "source": "DOC-009"
+      }
+    ],
+    "extractor": "LLM 동적 추출 (정상 연결 (gpt-4o-mini))"
+  },
+  "DOC-008": {
+    "raw_text": "아이들과 함께 평일에 묵었는데 컨디션도 좋고 조식도 맛있었어요.",
+    "triples": [
+      {
+        "subject": "고객",
+        "relation": "좋아함",
+        "object": "컨디션",
+        "node_type": "strength",
+        "source": "DOC-008"
+      },
+      {
+        "subject": "고객",
+        "relation": "좋아함",
+        "object": "조식",
+        "node_type": "strength",
+        "source": "DOC-008"
+      }
+    ],
+    "extractor": "LLM 동적 추출 (정상 연결 (gpt-4o-mini))"
+  },
+  "DOC-007": {
+    "raw_text": "좀 더 구석구석 깨끗하게 청소할 것. 침대 밑까지.",
+    "triples": [
+      {
+        "subject": "고객",
+        "relation": "불만",
+        "object": "청소 상태",
+        "node_type": "complaint_fixable",
+        "source": "DOC-007"
+      }
+    ],
+    "extractor": "LLM 동적 추출 (정상 연결 (gpt-4o-mini))"
+  },
+  "DOC-006": {
+    "raw_text": "뜨거운 물이 잘 안나오는 것 같아요.",
+    "triples": [
+      {
+        "subject": "고객",
+        "relation": "불만",
+        "object": "뜨거운 물이 잘 안나오는 것 같아요",
+        "node_type": "complaint_uncontrollable",
+        "source": "DOC-006"
+      }
+    ],
+    "extractor": "LLM 동적 추출 (정상 연결 (gpt-4o-mini))"
+  },
+  "DOC-005": {
+    "raw_text": "조식도 맛있고 청결해요!",
+    "triples": [
+      {
+        "subject": "조식",
+        "relation": "맛있음",
+        "object": "고객",
+        "node_type": "strength",
+        "source": "DOC-005"
+      },
+      {
+        "subject": "숙소",
+        "relation": "청결함",
+        "object": "고객",
+        "node_type": "strength",
+        "source": "DOC-005"
+      }
+    ],
+    "extractor": "LLM 동적 추출 (정상 연결 (gpt-4o-mini))"
+  },
+  "DOC-004": {
+    "raw_text": "[사장님 메모] 12월 겨울 평일 가동률을 현재 50%에서 65%까지 끌어올리는 것이 목표. 단, 브랜드 가치 유지를 위해 할인, 특가, 세일, 가격 문구는 광고에 절대 사용하지 말 것.",
+    "triples": [
+      {
+        "subject": "사장님",
+        "relation": "목표",
+        "object": "가동률 65%",
+        "node_type": "strength",
+        "source": "DOC-004"
+      },
+      {
+        "subject": "사장님",
+        "relation": "운영 제약",
+        "object": "할인, 특가, 세일, 가격 문구 사용 금지",
+        "node_type": "policy",
+        "source": "DOC-004"
+      }
+    ],
+    "extractor": "LLM 동적 추출 (정상 연결 (gpt-4o-mini))"
+  },
+  "DOC-003": {
+    "raw_text": "안녕하세요, 12월 평일 2인 기준 연박 예약 가능한지 문의드립니다. 혹시 조식 포함 여부도 알려주세요.",
+    "triples": [
+      {
+        "subject": "고객",
+        "relation": "문의함",
+        "object": "연박 예약 가능 여부",
+        "node_type": "complaint_uncontrollable",
+        "source": "DOC-003"
+      },
+      {
+        "subject": "고객",
+        "relation": "문의함",
+        "object": "조식 포함 여부",
+        "node_type": "complaint_uncontrollable",
+        "source": "DOC-003"
+      }
+    ],
+    "extractor": "LLM 동적 추출 (정상 연결 (gpt-4o-mini))"
+  },
+  "DOC-002": {
+    "raw_text": "새벽에 테라스에서 본 서귀포 해돋이가 아직도 기억에 남네요. 겨울 바다 보면서 조용히 쉬기 딱 좋습니다.",
+    "triples": [
+      {
+        "subject": "고객",
+        "relation": "기억에 남음",
+        "object": "서귀포 해돋이",
+        "node_type": "strength",
+        "source": "DOC-002"
+      },
+      {
+        "subject": "고객",
+        "relation": "선호함",
+        "object": "겨울 바다에서 조용히 쉬기",
+        "node_type": "strength",
+        "source": "DOC-002"
+      }
+    ],
+    "extractor": "LLM 동적 추출 (정상 연결 (gpt-4o-mini))"
+  },
+  "DOC-001": {
+    "raw_text": "남자친구랑 겨울 평일에 2박 묵었는데 아침에 침대에서 바로 보이는 오션뷰가 정말 예술이었어요. 조식도 정갈해서 커플 여행으로 최고입니다.",
+    "triples": [
+      {
+        "subject": "고객",
+        "relation": "선호함",
+        "object": "오션뷰",
+        "node_type": "strength",
+        "source": "DOC-001"
+      },
+      {
+        "subject": "고객",
+        "relation": "선호함",
+        "object": "조식",
+        "node_type": "strength",
+        "source": "DOC-001"
+      },
+      {
+        "subject": "고객",
+        "relation": "선호함",
+        "object": "커플 여행",
+        "node_type": "strength",
+        "source": "DOC-001"
+      }
+    ],
+    "extractor": "LLM 동적 추출 (정상 연결 (gpt-4o-mini))"
+  },
+  "DOC-021": {
+    "raw_text": "[실제 성과 학습] 시안 B(편안한 숙소)가 CTR 0.0% (시안 A 0.0% 대비 1.0배), 예약 0건(+0건), 예약당 비용 0원으로 우위를 기록함.",
+    "triples": [
+      {
+        "subject": "시안 B",
+        "relation": "성과",
+        "object": "CTR 0.0%",
+        "node_type": "strength",
+        "source": "DOC-021"
+      },
+      {
+        "subject": "시안 B",
+        "relation": "성과",
+        "object": "예약 0건",
+        "node_type": "strength",
+        "source": "DOC-021"
+      },
+      {
+        "subject": "시안 B",
+        "relation": "성과",
+        "object": "예약당 비용 0원",
+        "node_type": "strength",
+        "source": "DOC-021"
+      }
+    ],
+    "extractor": "LLM 동적 추출 (정상 연결 (gpt-4o-mini))"
+  }
+}

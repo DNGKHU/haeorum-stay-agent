@@ -1,0 +1,18 @@
+{
+  "has_past_campaign": true,
+  "campaign_name": "직전 캠페인",
+  "winner_variant": "B",
+  "winner_concept": "편안한 숙소",
+  "winner_ctr": 0.0,
+  "winner_bookings": 0,
+  "winner_cpa": 0,
+  "loser_variant": "A",
+  "loser_concept": "루프탑에서의 별과 해돋이 감상",
+  "loser_ctr": 0.0,
+  "loser_bookings": 0,
+  "loser_cpa": 0,
+  "occupancy_pct": 50,
+  "target_occupancy_pct": 65.0,
+  "shortfall_rooms": 18,
+  "learning_note": "[실제 성과 학습] 시안 B(편안한 숙소)가 CTR 0.0% (시안 A 0.0% 대비 1.0배), 예약 0건(+0건), 예약당 비용 0원으로 우위를 기록함."
+}
