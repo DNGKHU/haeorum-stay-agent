@@ -31,7 +31,7 @@ def _normalize_columns(df: pd.DataFrame) -> pd.DataFrame:
         ("링크클릭", lambda c: "링크클릭" in c or "linkclick" in c.lower()),
         ("링크클릭", lambda c: "클릭" in c and "률" not in c and "당" not in c),
         ("예약", lambda c: "예약" in c and "당" not in c),
-        ("시안", lambda c: c in {"시안", "광고이름", "AdName"} or "시안" in c or "광고" in c),
+        ("시안", lambda c: c in {"시안", "광고이름", "AdName"} or "시안" in c or ("광고" in c and "세트" not in c)),
         ("주차", lambda c: "주차" in c),
     ]
 
