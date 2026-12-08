@@ -86,6 +86,11 @@ def _to_clean_int_series(series: pd.Series) -> pd.Series:
     return series.apply(parse_cell)
 
 
+def _clean_cols(df):
+    df = df.copy()
+    df.columns = [str(c).replace('\ufeff', '').strip() for c in df.columns]
+    return df
+
 def analyze_campaign_performance(
     df: pd.DataFrame,
     existing_booked_rooms: int = 57,

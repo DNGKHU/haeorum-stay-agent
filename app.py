@@ -667,7 +667,7 @@ with tabs[4]:
         if perf_source == "성과 CSV 파일 직접 업로드":
             uploaded_csv = st.file_uploader("성과 CSV 파일 업로드", type=["csv"])
             if uploaded_csv is not None:
-                target_df = pd.read_csv(uploaded_csv)
+                target_df = pd.read_csv(uploaded_csv, encoding='utf-8-sig')
 
         existing_rooms = st.number_input("기존 예약 객실 수 (실)", value=57, min_value=0)
         total_rooms = st.number_input("전체 평일 가용 객실 수 (실)", value=115, min_value=1)
